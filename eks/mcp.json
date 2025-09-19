@@ -1,0 +1,29 @@
+{
+  "mcpServers": {
+    "kubernetes": {
+      "command": "npx",
+      "args": [
+        "mcp-server-kubernetes@latest"
+      ],
+      "env": {
+        "KUBECONFIG": "${HOME}/.kube/mcp_conf",
+        "ALLOW_ONLY_NON_DESTRUCTIVE_TOOLS": "true"
+      }
+    },
+    "awslabs.aws-api-mcp-server": {
+      "command": "uvx",
+      "args": [
+        "awslabs.aws-api-mcp-server@latest"
+      ],
+      "env": {
+        "AWS_REGION": "eu-west-1"
+      },
+      "disabled": false,
+      "autoApprove": []
+    },
+    "tmux": {
+      "command": "npx",
+      "args": ["-y", "tmux-mcp"]
+    }
+  }
+}
