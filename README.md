@@ -8,6 +8,7 @@ This repository contains pre-configured AI agents, each optimized for specific t
 
 ## Available Agents
 
+- **[Airflow Agent](./airflow/)** - Apache Airflow DAG troubleshooting and error analysis
 - **[EKS Agent](./eks/)** - Kubernetes management on AWS EKS clusters
 - **[Obsidian Agent](./obsidian/)** - Note-taking and knowledge management with Obsidian
 
